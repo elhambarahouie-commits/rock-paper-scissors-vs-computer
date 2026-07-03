@@ -1,6 +1,6 @@
 import random
 print("-----------------*****--------------------")
-print("----welcom to game Rock paper scissors----")
+print("----welcome to game Rock paper scissors----")
 print("\n")
 print("rock🪨   paper📃  scissors✂️ ") 
 scorePlayer=0
